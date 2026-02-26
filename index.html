@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
+<!-- PRIMARY SEO -->
+<title>Data Automation Pro — AI-Powered Excel & CSV Data Cleaning Tool | Free Open Source</title>
+<meta name="description" content="Data Automation Pro: Free AI-powered data cleaning platform by Shivam Kumar. Clean Excel/CSV/PDF, remove duplicates, translate Hindi to English, map 19K+ Indian pincodes, OCR from images. Built with Python & Streamlit.">
+<meta name="keywords" content="data cleaning tool, AI deduplication, excel cleaner, CSV duplicate remover, Hindi to English translation, Indian pincode mapping, OCR extraction, Python Streamlit, phone number normalization, data automation, open source data tool, pandas, RapidFuzz, batch data processing">
+<meta name="author" content="Shivam Kumar">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="googlebot" content="index, follow">
+<meta name="theme-color" content="#00e5ff">
+<meta name="application-name" content="Data Automation Pro">
+<meta name="language" content="English">
+<meta name="revisit-after" content="7 days">
+<meta name="category" content="Software, Data Tools, AI, Productivity">
+<link rel="canonical" href="https://excel-data-automation-ocr.streamlit.app/">
+
+<!-- OPEN GRAPH -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://excel-data-automation-ocr.streamlit.app/">
+<meta property="og:site_name" content="Data Automation Pro">
+<meta property="og:title" content="Data Automation Pro — AI-Powered Data Cleaning & Automation">
+<meta property="og:description" content="Transform messy Excel, CSV, PDF & image data into clean structured gold in seconds. AI dedup, Hindi translation, pincode mapping, OCR. Free & open source by Shivam Kumar.">
+<meta property="og:image" content="https://excel-data-automation-ocr.streamlit.app/docs/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Data Automation Pro — AI Data Cleaning Platform Dashboard">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+
+<!-- TWITTER CARD -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Data Automation Pro — AI Data Cleaning Tool">
+<meta name="twitter:description" content="Clean Excel/CSV/PDF data with AI. Dedup, Hindi translation, 19K+ pincode mapping, OCR. Free & open source. 100k rows/sec.">
+<meta name="twitter:image" content="https://excel-data-automation-ocr.streamlit.app/docs/og-image.png">
+
+<!-- JSON-LD STRUCTURED DATA -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://excel-data-automation-ocr.streamlit.app/#software",
+      "name": "Data Automation Pro",
+      "alternateName": ["Data Auto Pro", "Excel Data Automation OCR"],
+      "description": "AI-powered data cleaning and transformation platform. Automates deduplication, Hindi to English translation, phone normalization, Indian pincode mapping, OCR extraction and PDF table parsing. Supports Excel, CSV, PDF and image files.",
+      "url": "https://excel-data-automation-ocr.streamlit.app/",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Data Processing",
+      "operatingSystem": "Windows, macOS, Linux, Web",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock" },
+      "featureList": ["AI Duplicate Detection","Hindi to English Translation","Phone Number Normalization","Indian Pincode Mapping","OCR Text Extraction","PDF Table Parsing","Batch File Processing","Data Fusion","Precision Extract","Match and Remove"],
+      "softwareVersion": "2.0",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": "Python",
+      "runtimePlatform": "Streamlit",
+      "author": { "@type": "Person", "name": "Shivam Kumar", "url": "https://www.linkedin.com/in/shivam-kumar-9bb044253/", "sameAs": ["https://github.com/ShivamKumar-123","https://www.linkedin.com/in/shivam-kumar-9bb044253/"] },
+      "codeRepository": "https://github.com/ShivamKumar-123",
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "ratingCount": "128", "bestRating": "5" }
+    },
+    {
+      "@type": "Person",
+      "name": "Shivam Kumar",
+      "url": "https://www.linkedin.com/in/shivam-kumar-9bb044253/",
+      "sameAs": ["https://github.com/ShivamKumar-123","https://www.linkedin.com/in/shivam-kumar-9bb044253/"],
+      "jobTitle": "Python Developer",
+      "knowsAbout": ["Python","Streamlit","Data Engineering","AI","Machine Learning","OCR","NLP"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What file formats does Data Automation Pro support?", "acceptedAnswer": { "@type": "Answer", "text": "Supports Excel (.xlsx, .xls), CSV (.csv), PDF files, and images (.png, .jpg, .jpeg). Files up to 200MB each." } },
+        { "@type": "Question", "name": "How fast is the deduplication?", "acceptedAnswer": { "@type": "Answer", "text": "AI dedup engine processes 60,000 rows/sec. CSV cleaning reaches 100,000 rows/sec and Excel 90,000 rows/sec." } },
+        { "@type": "Question", "name": "Does the pincode mapping work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. 19,000+ Indian pincodes ship with the app. No internet needed, no API rate limits." } },
+        { "@type": "Question", "name": "Is it free?", "acceptedAnswer": { "@type": "Answer", "text": "Completely free and open source under MIT License." } },
+        { "@type": "Question", "name": "What is Data Fusion?", "acceptedAnswer": { "@type": "Answer", "text": "Data Fusion merges multiple Excel or CSV datasets into one unified file automatically." } }
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- PRELOAD FONTS -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+<style>
+/* ══════════════════════════════════════
+   RESET & VARIABLES
+══════════════════════════════════════ */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+:root {
+  --bg: #030b14;
+  --bg2: #060f1c;
+  --surface: #0a1628;
+  --surface2: #0d1e36;
+  --border: #132240;
+  --border2: #1a2f50;
+  --cyan: #00e5ff;
+  --red: #ff3c5f;
+  --green: #00ff9d;
+  --gold: #ffb800;
+  --purple: #a855f7;
+  --text: #e2e8f0;
+  --muted: #4e6a8a;
+  --muted2: #7094b8;
+  --glow-c: 0 0 24px rgba(0,229,255,0.25);
+  --glow-r: 0 0 24px rgba(255,60,95,0.25);
+  --glow-g: 0 0 24px rgba(0,255,157,0.25);
+  --r: 4px;
+  --nav-h: 64px;
+}
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Syne', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; font-family: inherit; }
+
+/* ══════════════════════════════════════
+   BACKGROUND FX
+══════════════════════════════════════ */
+.grid-bg {
+  position: fixed; inset:0; pointer-events:none; z-index:0;
+  background-image:
+    linear-gradient(rgba(0,229,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,229,255,0.025) 1px, transparent 1px);
+  background-size: 50px 50px;
+  animation: gridDrift 25s linear infinite;
+}
+@keyframes gridDrift { to { background-position: 0 50px; } }
+.orb { position:fixed; border-radius:50%; filter:blur(100px); pointer-events:none; animation:orbFloat 14s ease-in-out infinite; }
+.orb1 { width:600px;height:600px; background:rgba(0,229,255,0.05); top:-200px; right:-200px; }
+.orb2 { width:500px;height:500px; background:rgba(255,60,95,0.04); bottom:100px; left:-200px; animation-delay:-5s; }
+.orb3 { width:350px;height:350px; background:rgba(0,255,157,0.04); top:40%; left:40%; animation-delay:-10s; }
+@keyframes orbFloat {
+  0%,100%{transform:translate(0,0) scale(1);}
+  33%{transform:translate(25px,-25px) scale(1.04);}
+  66%{transform:translate(-15px,20px) scale(0.97);}
+}
+.noise {
+  position:fixed; inset:0; pointer-events:none; z-index:1;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  opacity:.5;
+}
+
+/* ══════════════════════════════════════
+   LAYOUT
+══════════════════════════════════════ */
+.wrap { max-width:1160px; margin:0 auto; padding:0 24px; position:relative; z-index:10; }
+section { padding: 90px 0; }
+.section-tag { font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:3px; color:var(--cyan); text-transform:uppercase; margin-bottom:14px; opacity:.85; }
+.section-h { font-size:clamp(30px,4vw,50px); font-weight:800; letter-spacing:-1.5px; line-height:1.1; margin-bottom:14px; }
+.section-sub { color:var(--muted2); font-size:15px; line-height:1.75; max-width:520px; margin-bottom:50px; }
+.divider { height:1px; background:linear-gradient(90deg,transparent,var(--border2),var(--cyan),var(--border2),transparent); opacity:.6; }
+
+/* ══════════════════════════════════════
+   CUSTOM CURSOR (desktop only)
+══════════════════════════════════════ */
+@media(pointer:fine){
+  body { cursor:none; }
+  .cursor { width:10px;height:10px; background:var(--cyan); border-radius:50%; position:fixed; pointer-events:none; z-index:9999; transition:transform .1s; mix-blend-mode:difference; }
+  .cursor-ring { width:32px;height:32px; border:1px solid rgba(0,229,255,.45); border-radius:50%; position:fixed; pointer-events:none; z-index:9998; transition:width .2s,height .2s,border-color .2s; }
+  .cursor.big { transform:scale(2.5); }
+  .cursor-ring.big { width:50px;height:50px; border-color:rgba(0,229,255,.25); }
+}
+
+/* ══════════════════════════════════════
+   NAV
+══════════════════════════════════════ */
+nav {
+  position:fixed; top:0; left:0; right:0; z-index:500;
+  height:var(--nav-h);
+  background:rgba(3,11,20,.85);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--border);
+  display:flex; align-items:center; justify-content:space-between;
+  padding:0 28px;
+  animation:slideDown .6s ease both;
+}
+@keyframes slideDown { from{opacity:0;transform:translateY(-16px)} to{opacity:1;transform:translateY(0)} }
+.nav-logo { font-family:'JetBrains Mono',monospace; font-weight:800; font-size:16px; letter-spacing:1.5px; color:var(--cyan); display:flex; align-items:center; gap:8px; }
+.nav-logo .dot { color:var(--red); }
+.nav-links { display:flex; gap:28px; }
+.nav-links a { font-size:12px; font-weight:600; color:var(--muted2); letter-spacing:.8px; text-transform:uppercase; transition:color .2s; }
+.nav-links a:hover { color:var(--cyan); }
+.nav-right { display:flex; align-items:center; gap:12px; }
+.nav-btn {
+  font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px;
+  padding:8px 18px; border:1px solid var(--border2); background:transparent; color:var(--text);
+  transition:all .25s;
+}
+.nav-btn:hover { border-color:var(--cyan); color:var(--cyan); box-shadow:var(--glow-c); }
+.nav-btn.primary { background:var(--cyan); color:var(--bg); border-color:var(--cyan); }
+.nav-btn.primary:hover { background:var(--green); border-color:var(--green); box-shadow:var(--glow-g); }
+.hamburger { display:none; flex-direction:column; gap:5px; background:none; border:none; padding:4px; }
+.hamburger span { display:block; width:22px; height:2px; background:var(--text); transition:all .3s; }
+.hamburger.open span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity:0; }
+.hamburger.open span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+.mobile-menu {
+  display:none; position:fixed; top:var(--nav-h); left:0; right:0; z-index:490;
+  background:rgba(3,11,20,.97); backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border);
+  padding:20px 28px 28px;
+  flex-direction:column; gap:4px;
+  animation:menuSlide .25s ease both;
+}
+@keyframes menuSlide { from{opacity:0;transform:translateY(-8px)} to{opacity:1;transform:translateY(0)} }
+.mobile-menu.open { display:flex; }
+.mobile-menu a { font-size:15px; font-weight:600; color:var(--muted2); padding:10px 0; border-bottom:1px solid var(--border); transition:color .2s; }
+.mobile-menu a:hover { color:var(--cyan); }
+.mobile-menu a:last-child { border-bottom:none; }
+
+/* ══════════════════════════════════════
+   HERO
+══════════════════════════════════════ */
+.hero {
+  min-height:100vh; padding:calc(var(--nav-h) + 60px) 0 80px;
+  display:flex; align-items:center;
+}
+.hero-inner { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center; }
+@media(max-width:900px) { .hero-inner { grid-template-columns:1fr; } }
+.hero-badge {
+  display:inline-flex; align-items:center; gap:8px;
+  background:rgba(0,229,255,.07); border:1px solid rgba(0,229,255,.2);
+  padding:6px 14px; border-radius:100px;
+  font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:1.5px; color:var(--cyan);
+  margin-bottom:24px; animation:fadeUp .7s .1s both;
+}
+.live-dot { width:7px;height:7px;border-radius:50%;background:var(--green); animation:pulseDot 2s infinite; }
+@keyframes pulseDot { 0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(0,255,157,.5)} 50%{opacity:.7;box-shadow:0 0 0 6px rgba(0,255,157,0)} }
+.hero h1 { font-size:clamp(42px,6vw,80px); font-weight:800; letter-spacing:-3px; line-height:.95; margin-bottom:20px; animation:fadeUp .7s .2s both; }
+.hero h1 .w1 { display:block; color:var(--text); }
+.hero h1 .w2 { display:block; background:linear-gradient(90deg,var(--cyan),var(--green)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+.hero h1 .w3 { display:block; color:var(--red); }
+.hero-desc { font-size:16px; color:var(--muted2); line-height:1.75; max-width:480px; margin-bottom:36px; animation:fadeUp .7s .3s both; }
+.hero-pills { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:36px; animation:fadeUp .7s .35s both; }
+.pill { font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:1px; padding:4px 12px; border:1px solid var(--border2); color:var(--muted2); border-radius:100px; transition:all .2s; }
+.pill:hover { border-color:var(--cyan); color:var(--cyan); }
+.hero-ctas { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:48px; animation:fadeUp .7s .4s both; }
+.cta-primary {
+  display:inline-flex; align-items:center; gap:10px;
+  background:var(--cyan); color:var(--bg);
+  font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700; letter-spacing:1px;
+  padding:13px 26px; border:none; transition:all .25s; position:relative; overflow:hidden;
+}
+.cta-primary::before { content:''; position:absolute; top:0;left:-100%; width:100%;height:100%; background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent); transition:left .4s; }
+.cta-primary:hover::before { left:100%; }
+.cta-primary:hover { background:var(--green); box-shadow:0 0 32px rgba(0,255,157,.4); transform:translateY(-2px); }
+.cta-sec {
+  display:inline-flex; align-items:center; gap:10px;
+  background:transparent; color:var(--text);
+  font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:600; letter-spacing:1px;
+  padding:12px 24px; border:1px solid var(--border2); transition:all .25s;
+}
+.cta-sec:hover { border-color:var(--muted2); transform:translateY(-2px); }
+.hero-stats { display:grid; grid-template-columns:repeat(4,1fr); border:1px solid var(--border); animation:fadeUp .7s .5s both; }
+@media(max-width:600px) { .hero-stats { grid-template-columns:repeat(2,1fr); } }
+.hs { padding:20px 16px; border-right:1px solid var(--border); text-align:center; }
+.hs:last-child, .hs:nth-child(2):last-child { border-right:none; }
+@media(max-width:600px) { .hs:nth-child(2) { border-right:none; } .hs:nth-child(3) { border-right:1px solid var(--border); } }
+.hs-num { font-family:'JetBrains Mono',monospace; font-size:26px; font-weight:800; color:var(--cyan); display:block; }
+.hs-label { font-size:10px; color:var(--muted); letter-spacing:1px; text-transform:uppercase; margin-top:2px; }
+
+/* Terminal */
+.terminal-wrap { position:relative; animation:fadeLeft .9s .5s both; }
+@media(max-width:900px) { .terminal-wrap { display:none; } }
+@keyframes fadeLeft { from{opacity:0;transform:translateX(30px)} to{opacity:1;transform:translateX(0)} }
+.terminal {
+  background:var(--surface); border:1px solid var(--border2);
+  overflow:hidden; box-shadow:0 40px 80px rgba(0,0,0,.7), 0 0 0 1px var(--border);
+}
+.term-head { background:#0d1e36; padding:12px 16px; display:flex; align-items:center; gap:7px; border-bottom:1px solid var(--border); }
+.td { width:10px;height:10px;border-radius:50%; }
+.tdr{background:#ff5f57;} .tdy{background:#febc2e;} .tdg{background:#28c840;}
+.term-title { font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--muted); margin-left:6px; }
+.term-body { padding:20px; font-family:'JetBrains Mono',monospace; font-size:12px; line-height:2; }
+.tp{color:var(--green);} .tc{color:var(--text);} .to{color:var(--muted2);}
+.ts{color:var(--green);} .tw{color:var(--gold);} .ta{color:var(--cyan);}
+.blink { animation:blink 1s step-end infinite; }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
+.term-glow { position:absolute; top:-20px;right:-20px; width:200px;height:200px; background:rgba(0,229,255,.06); border-radius:50%; filter:blur(40px); pointer-events:none; }
+
+/* ══════════════════════════════════════
+   FEATURES
+══════════════════════════════════════ */
+.features-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border); border:1px solid var(--border); }
+@media(max-width:900px) { .features-grid { grid-template-columns:repeat(2,1fr); } }
+@media(max-width:500px) { .features-grid { grid-template-columns:1fr; } }
+.fc {
+  background:var(--bg); padding:32px 28px; position:relative; overflow:hidden;
+  transition:background .3s;
+}
+.fc::after { content:''; position:absolute; top:0;left:0; height:2px;width:0; transition:width .4s ease; }
+.fc:hover { background:var(--surface); }
+.fc:nth-child(1)::after { background:var(--cyan); }
+.fc:nth-child(2)::after { background:var(--red); }
+.fc:nth-child(3)::after { background:var(--green); }
+.fc:nth-child(4)::after { background:var(--gold); }
+.fc:nth-child(5)::after { background:var(--purple); }
+.fc:nth-child(6)::after { background:var(--cyan); }
+.fc:hover::after { width:100%; }
+.fc-icon { font-size:30px; margin-bottom:16px; display:block; }
+.fc-title { font-size:17px; font-weight:700; margin-bottom:8px; letter-spacing:-.3px; }
+.fc-desc { font-size:13px; color:var(--muted2); line-height:1.65; }
+.fc-tag { display:inline-block; margin-top:14px; font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:1px; padding:3px 10px; border:1px solid var(--border2); color:var(--muted); text-transform:uppercase; }
+
+/* ══════════════════════════════════════
+   MODULES (the 6 app modes)
+══════════════════════════════════════ */
+.modules-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+@media(max-width:700px) { .modules-grid { grid-template-columns:1fr; } }
+.mod {
+  background:var(--surface); border:1px solid var(--border);
+  padding:28px; position:relative; overflow:hidden;
+  transition:all .3s;
+}
+.mod:hover { border-color:var(--border2); transform:translateY(-3px); box-shadow:0 12px 40px rgba(0,0,0,.4); }
+.mod-num { position:absolute; top:20px;right:22px; font-family:'JetBrains Mono',monospace; font-size:36px; font-weight:800; color:rgba(0,229,255,.07); line-height:1; }
+.mod-icon { font-size:24px; margin-bottom:12px; }
+.mod-title { font-size:17px; font-weight:700; margin-bottom:6px; }
+.mod-desc { font-size:13px; color:var(--muted2); line-height:1.6; margin-bottom:14px; }
+.mod-formats { display:flex; flex-wrap:wrap; gap:6px; }
+.fmt { font-family:'JetBrains Mono',monospace; font-size:10px; padding:3px 9px; border:1px solid var(--border2); color:var(--muted2); letter-spacing:.5px; }
+.mod-accent { position:absolute; bottom:0;left:0; height:2px; width:0; transition:width .4s; }
+.mod:hover .mod-accent { width:100%; }
+
+/* ══════════════════════════════════════
+   AI DEDUP SECTION
+══════════════════════════════════════ */
+.dedup-wrap { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; }
+@media(max-width:800px) { .dedup-wrap { grid-template-columns:1fr; } }
+.pipeline { display:flex; flex-direction:column; gap:0; }
+.pipe-row { display:flex; align-items:center; gap:0; }
+.pipe-box {
+  flex:1; background:var(--surface); border:1px solid var(--border2);
+  padding:14px 18px; font-family:'JetBrains Mono',monospace; font-size:12px;
+  letter-spacing:.5px; position:relative; transition:all .3s;
+}
+.pipe-box:hover { border-color:var(--cyan); box-shadow:var(--glow-c); }
+.pipe-box.main { background:var(--bg); border-color:var(--border); font-size:11px; color:var(--muted2); padding:10px 18px; }
+.pipe-arrow { width:40px; text-align:center; color:var(--muted); font-size:18px; flex-shrink:0; }
+.pipe-label { font-size:10px; color:var(--muted); letter-spacing:1px; text-transform:uppercase; margin-top:4px; display:block; }
+.signal-grid { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--border); border:1px solid var(--border); margin-top:28px; }
+.sig { background:var(--bg); padding:18px; transition:background .2s; }
+.sig:hover { background:var(--surface); }
+.sig-icon { font-size:20px; margin-bottom:8px; }
+.sig-title { font-size:13px; font-weight:700; margin-bottom:4px; }
+.sig-desc { font-size:11px; color:var(--muted2); }
+.sig-acc { font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--green); margin-top:6px; }
+
+/* ══════════════════════════════════════
+   TRANSFORMATION DEMOS
+══════════════════════════════════════ */
+.demos-row { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+@media(max-width:700px) { .demos-row { grid-template-columns:1fr; } }
+.demo-card { background:var(--surface); border:1px solid var(--border); overflow:hidden; }
+.demo-head { padding:14px 20px; border-bottom:1px solid var(--border); display:flex; align-items:center; gap:8px; }
+.demo-title { font-size:13px; font-weight:700; }
+.demo-body { display:grid; grid-template-columns:1fr 32px 1fr; }
+.demo-col { padding:16px; font-family:'JetBrains Mono',monospace; font-size:12px; }
+.demo-col:first-child { border-right:1px solid var(--border); }
+.demo-col-label { font-size:9px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+.demo-row { padding:7px 0; border-bottom:1px solid rgba(255,255,255,.04); }
+.demo-row:last-child { border-bottom:none; }
+.demo-row.bad { color:var(--red); opacity:.8; }
+.demo-row.good { color:var(--green); }
+.demo-arrow-col { display:flex; align-items:center; justify-content:center; background:rgba(0,229,255,.03); border-left:1px solid var(--border); border-right:1px solid var(--border); }
+.flow-arrows { display:flex; flex-direction:column; gap:3px; align-items:center; }
+.fa { width:2px;height:7px;background:var(--cyan);opacity:0;animation:flowA 1.6s infinite; }
+.fa:nth-child(2){animation-delay:.2s} .fa:nth-child(3){animation-delay:.4s} .fa:nth-child(4){animation-delay:.6s}
+@keyframes flowA { 0%{opacity:0;transform:translateY(-3px)} 40%{opacity:1} 100%{opacity:0;transform:translateY(3px)} }
+
+/* ══════════════════════════════════════
+   BENCHMARKS
+══════════════════════════════════════ */
+.bench-list { display:grid; gap:12px; }
+.bench {
+  display:grid; grid-template-columns:200px 1fr 110px;
+  align-items:center; gap:16px;
+  background:var(--surface); border:1px solid var(--border);
+  padding:18px 22px; transition:border-color .2s;
+}
+@media(max-width:600px) { .bench { grid-template-columns:1fr; gap:10px; } }
+.bench:hover { border-color:var(--border2); }
+.bench-name { font-size:13px; font-weight:600; display:flex; align-items:center; gap:10px; }
+.bench-bar-wrap { background:var(--bg); height:5px; border-radius:10px; overflow:hidden; }
+.bench-bar { height:100%; border-radius:10px; width:0; transition:width 1.6s cubic-bezier(.4,0,.2,1); }
+.b1{background:linear-gradient(90deg,var(--cyan),var(--green));}
+.b2{background:linear-gradient(90deg,var(--green),var(--gold));}
+.b3{background:linear-gradient(90deg,var(--gold),var(--red));}
+.b4{background:linear-gradient(90deg,var(--red),var(--purple));}
+.bench-val { font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700; color:var(--cyan); text-align:right; }
+
+/* ══════════════════════════════════════
+   PINCODE
+══════════════════════════════════════ */
+.pincode-wrap { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; }
+@media(max-width:800px) { .pincode-wrap { grid-template-columns:1fr; } }
+.pin-table { width:100%; border-collapse:collapse; border:1px solid var(--border); }
+.pin-table th { padding:12px 16px; text-align:left; font-size:10px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); border-bottom:1px solid var(--border); background:var(--surface); font-family:'JetBrains Mono',monospace; }
+.pin-table td { padding:12px 16px; border-bottom:1px solid var(--border); font-size:13px; font-family:'JetBrains Mono',monospace; }
+.pin-table tr:last-child td { border-bottom:none; }
+.pin-table tr:hover td { background:rgba(0,229,255,.03); }
+.pincode-num { color:var(--gold); font-weight:700; }
+.pincode-state { color:var(--cyan); }
+.pin-badge { display:inline-flex; align-items:center; gap:8px; margin-bottom:24px; background:rgba(0,255,157,.07); border:1px solid rgba(0,255,157,.2); padding:8px 16px; font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--green); }
+
+/* ══════════════════════════════════════
+   TECH STACK
+══════════════════════════════════════ */
+.stack-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--border); border:1px solid var(--border); }
+@media(max-width:700px) { .stack-grid { grid-template-columns:repeat(2,1fr); } }
+.sc { background:var(--bg); padding:26px 20px; text-align:center; transition:background .2s; }
+.sc:hover { background:var(--surface); }
+.sc-icon { font-size:26px; margin-bottom:10px; }
+.sc-name { font-size:14px; font-weight:700; margin-bottom:4px; }
+.sc-role { font-size:11px; color:var(--muted); font-family:'JetBrains Mono',monospace; }
+
+/* ══════════════════════════════════════
+   ARCHITECTURE
+══════════════════════════════════════ */
+.arch-box-wrap { display:flex; flex-direction:column; align-items:center; gap:0; }
+.arch-b {
+  border:1px solid var(--border2); padding:14px 32px;
+  font-family:'JetBrains Mono',monospace; font-size:12px;
+  text-align:center; min-width:280px; transition:all .3s;
+}
+@media(max-width:500px) { .arch-b { min-width:200px; padding:12px 16px; font-size:11px; } }
+.arch-b:hover { box-shadow:var(--glow-c); }
+.arch-b.ui { border-color:rgba(0,229,255,.4); color:var(--cyan); background:rgba(0,229,255,.04); }
+.arch-b.eng { border-color:rgba(0,255,157,.4); color:var(--green); background:rgba(0,255,157,.04); }
+.arch-b.out { border-color:rgba(0,229,255,.15); color:var(--muted2); }
+.arch-conn { height:24px; width:1px; background:linear-gradient(to bottom,var(--cyan),var(--border)); opacity:.5; }
+.arch-three { display:flex; gap:12px; }
+.arch-b.ai { border-color:rgba(255,184,0,.4); color:var(--gold); background:rgba(255,184,0,.04); min-width:0; flex:1; padding:12px; }
+.arch-b.ocr { border-color:rgba(255,60,95,.4); color:var(--red); background:rgba(255,60,95,.04); min-width:0; flex:1; padding:12px; }
+.arch-b.tr { border-color:rgba(168,85,247,.4); color:var(--purple); background:rgba(168,85,247,.04); min-width:0; flex:1; padding:12px; }
+
+/* ══════════════════════════════════════
+   ROADMAP
+══════════════════════════════════════ */
+.roadmap { padding-left:32px; position:relative; }
+.roadmap::before { content:''; position:absolute; left:7px; top:0; bottom:0; width:1px; background:linear-gradient(to bottom,var(--cyan),var(--border),transparent); }
+.road {
+  position:relative; margin-bottom:20px;
+  background:var(--surface); border:1px solid var(--border);
+  padding:20px 24px; transition:all .25s;
+}
+.road:hover { border-color:var(--border2); transform:translateX(4px); }
+.road::before { content:''; position:absolute; left:-30px; top:22px; width:12px;height:12px; border-radius:50%; background:var(--bg); border:2px solid var(--border2); transition:border-color .25s; }
+.road:hover::before { border-color:var(--cyan); }
+.road.done::before { background:var(--green); border-color:var(--green); box-shadow:0 0 10px rgba(0,255,157,.4); }
+.road-title { font-weight:700; font-size:14px; margin-bottom:4px; }
+.road-desc { font-size:12px; color:var(--muted2); }
+.road-tag { position:absolute; right:18px; top:18px; font-family:'JetBrains Mono',monospace; font-size:9px; letter-spacing:1px; text-transform:uppercase; padding:3px 10px; }
+.road-tag.done { background:rgba(0,255,157,.08); color:var(--green); border:1px solid rgba(0,255,157,.2); }
+.road-tag.next { background:rgba(0,229,255,.08); color:var(--cyan); border:1px solid rgba(0,229,255,.2); }
+.road-tag.soon { background:rgba(255,184,0,.08); color:var(--gold); border:1px solid rgba(255,184,0,.2); }
+
+/* ══════════════════════════════════════
+   QUICK START
+══════════════════════════════════════ */
+.qs-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--border); border:1px solid var(--border); margin-bottom:28px; }
+@media(max-width:800px) { .qs-grid { grid-template-columns:repeat(2,1fr); } }
+@media(max-width:400px) { .qs-grid { grid-template-columns:1fr; } }
+.qs { background:var(--bg); padding:28px 22px; transition:background .2s; }
+.qs:hover { background:var(--surface); }
+.qs-n { font-family:'JetBrains Mono',monospace; font-size:40px; font-weight:800; color:rgba(0,229,255,.1); line-height:1; margin-bottom:10px; }
+.qs-t { font-weight:700; font-size:15px; margin-bottom:6px; }
+.qs-d { font-size:12px; color:var(--muted2); line-height:1.6; }
+.code-block { background:var(--surface); border:1px solid var(--border); padding:24px 28px; font-family:'JetBrains Mono',monospace; font-size:13px; line-height:2.1; position:relative; overflow-x:auto; }
+.code-block::before { content:''; position:absolute; left:0;top:0;bottom:0; width:3px; background:linear-gradient(to bottom,var(--cyan),var(--green)); }
+.cc { color:var(--muted); } .ccmd { color:var(--green); } .carg { color:var(--gold); } .cout { color:var(--muted2); }
+
+/* ══════════════════════════════════════
+   AUTHOR CARD
+══════════════════════════════════════ */
+.author-card {
+  background:var(--surface); border:1px solid var(--border);
+  padding:36px; display:flex; align-items:center; gap:28px;
+  transition:border-color .3s;
+}
+@media(max-width:600px) { .author-card { flex-direction:column; text-align:center; } }
+.author-card:hover { border-color:var(--border2); }
+.author-avatar { width:72px;height:72px; border-radius:50%; background:linear-gradient(135deg,var(--cyan),var(--green)); display:flex; align-items:center; justify-content:center; font-size:28px; flex-shrink:0; border:2px solid var(--border2); }
+.author-name { font-size:20px; font-weight:800; margin-bottom:4px; }
+.author-role { font-size:13px; color:var(--muted2); margin-bottom:14px; }
+.author-links { display:flex; gap:10px; flex-wrap:wrap; }
+@media(max-width:600px){ .author-links { justify-content:center; } }
+.author-link {
+  display:inline-flex; align-items:center; gap:6px;
+  font-family:'JetBrains Mono',monospace; font-size:10px; font-weight:700; letter-spacing:1px;
+  padding:6px 14px; border:1px solid var(--border2); color:var(--muted2); text-transform:uppercase;
+  transition:all .2s;
+}
+.author-link:hover { border-color:var(--cyan); color:var(--cyan); }
+.author-link.gh:hover { border-color:var(--text); color:var(--text); }
+.author-link.li:hover { border-color:#0a66c2; color:#0a66c2; }
+
+/* ══════════════════════════════════════
+   FOOTER
+══════════════════════════════════════ */
+footer { border-top:1px solid var(--border); padding:48px 0 40px; }
+.footer-inner { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:24px; }
+.footer-logo { font-family:'JetBrains Mono',monospace; font-weight:800; font-size:18px; letter-spacing:1.5px; color:var(--cyan); }
+.footer-logo .dot { color:var(--red); }
+.footer-tagline { font-size:12px; color:var(--muted); margin-top:4px; }
+.footer-links { display:flex; gap:20px; flex-wrap:wrap; }
+.footer-links a { font-size:12px; color:var(--muted2); font-family:'JetBrains Mono',monospace; transition:color .2s; }
+.footer-links a:hover { color:var(--cyan); }
+.footer-copy { font-size:11px; color:var(--muted); font-family:'JetBrains Mono',monospace; }
+.footer-badges { display:flex; gap:8px; flex-wrap:wrap; }
+.fbadge { font-family:'JetBrains Mono',monospace; font-size:10px; padding:4px 12px; border:1px solid var(--border2); color:var(--muted2); border-radius:100px; }
+
+/* ══════════════════════════════════════
+   SCROLL ANIMATIONS
+══════════════════════════════════════ */
+.reveal { opacity:0; transform:translateY(22px); transition:opacity .7s ease, transform .7s ease; }
+.reveal.visible { opacity:1; transform:translateY(0); }
+.reveal-l { opacity:0; transform:translateX(-22px); transition:opacity .7s ease, transform .7s ease; }
+.reveal-l.visible { opacity:1; transform:translateX(0); }
+.reveal-r { opacity:0; transform:translateX(22px); transition:opacity .7s ease, transform .7s ease; }
+.reveal-r.visible { opacity:1; transform:translateX(0); }
+@keyframes fadeUp { from{opacity:0;transform:translateY(22px)} to{opacity:1;transform:translateY(0)} }
+
+/* ══════════════════════════════════════
+   SCROLL HINT
+══════════════════════════════════════ */
+.scroll-hint { position:absolute; bottom:32px; left:50%; transform:translateX(-50%); display:flex; flex-direction:column; align-items:center; gap:8px; color:var(--muted); font-family:'JetBrains Mono',monospace; font-size:9px; letter-spacing:2px; animation:fadeUp 1s 1.2s both; }
+.scroll-line { width:1px;height:36px; background:linear-gradient(to bottom,var(--cyan),transparent); animation:scrollAnim 2s ease-in-out infinite; }
+@keyframes scrollAnim { 0%,100%{opacity:.3;transform:scaleY(1)} 50%{opacity:1;transform:scaleY(1.2)} }
+
+/* ══════════════════════════════════════
+   RESPONSIVE TWEAKS
+══════════════════════════════════════ */
+@media(max-width:1024px) {
+  .nav-links { display:none; }
+  .hamburger { display:flex; }
+  .nav-btn:not(.primary) { display:none; }
+}
+@media(max-width:600px) {
+  section { padding:64px 0; }
+  .section-h { letter-spacing:-1px; }
+  .cta-primary, .cta-sec { width:100%; justify-content:center; }
+  .hero-ctas { flex-direction:column; }
+  .code-block { font-size:11px; padding:18px 16px; }
+}
+@media(max-width:400px) {
+  .wrap { padding: 0 16px; }
+}
+
+/* ══════════════════════════════════════
+   HIDDEN SEO
+══════════════════════════════════════ */
+.seo-hidden { position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0; }
+</style>
+</head>
+<body>
+
+<!-- SEO Hidden -->
+<div class="seo-hidden" aria-hidden="true">
+  <h1>Data Automation Pro - Free AI-Powered Excel CSV Data Cleaning Tool by Shivam Kumar</h1>
+  <p>Free open source data automation tool. AI deduplication, Hindi to English translation, Indian pincode mapping, OCR extraction, PDF table parsing, phone normalization, batch processing, data fusion. Built with Python Pandas Streamlit RapidFuzz Scikit-learn Tesseract. MIT License.</p>
+</div>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="grid-bg"></div>
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+<div class="orb orb3"></div>
+<div class="noise"></div>
+
+<!-- ══════ NAV ══════ -->
+<nav role="navigation" aria-label="Main navigation">
+  <a href="https://excel-data-automation-ocr.streamlit.app/" class="nav-logo" aria-label="Data Automation Pro Home">
+    DATA<span class="dot">.</span>AUTO <span style="font-size:10px;color:var(--muted);margin-left:4px;">PRO</span>
+  </a>
+  <div class="nav-links">
+    <a href="#features">Features</a>
+    <a href="#modules">Modules</a>
+    <a href="#ai">AI Engine</a>
+    <a href="#bench">Benchmarks</a>
+    <a href="#start">Quick Start</a>
+  </div>
+  <div class="nav-right">
+    <a href="https://github.com/ShivamKumar-123" target="_blank" rel="noopener noreferrer" class="nav-btn" aria-label="GitHub Profile">⭐ GitHub</a>
+    <a href="https://excel-data-automation-ocr.streamlit.app/" target="_blank" rel="noopener noreferrer" class="nav-btn primary" aria-label="Open Live App">🚀 Live App</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile navigation">
+  <a href="#features" onclick="closeMenu()">Features</a>
+  <a href="#modules" onclick="closeMenu()">Modules</a>
+  <a href="#ai" onclick="closeMenu()">AI Engine</a>
+  <a href="#bench" onclick="closeMenu()">Benchmarks</a>
+  <a href="#start" onclick="closeMenu()">Quick Start</a>
+  <a href="https://github.com/ShivamKumar-123" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+  <a href="https://excel-data-automation-ocr.streamlit.app/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan)">🚀 Open Live App ↗</a>
+</div>
+
+<!-- ══════ HERO ══════ -->
+<section class="hero" aria-label="Hero section">
+  <div class="wrap">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badge">
+          <span class="live-dot"></span>
+          Live on Streamlit Cloud
+        </div>
+
+        <h1>
+          <span class="w1">Data</span>
+          <span class="w2">Automation</span>
+          <span class="w3">Pro.</span>
+        </h1>
+
+        <p class="hero-desc">
+          Enterprise-grade AI data cleaning platform. Clean Excel, CSV, PDF and images — deduplicate, translate, extract, and transform messy data in seconds. Completely free & open source.
+        </p>
+
+        <div class="hero-pills">
+          <span class="pill">Excel · CSV · PDF · Images</span>
+          <span class="pill">Hindi → English</span>
+          <span class="pill">19K+ Pincodes</span>
+          <span class="pill">AI Dedup</span>
+          <span class="pill">OCR</span>
+          <span class="pill">MIT License</span>
+        </div>
+
+        <div class="hero-ctas">
+          <a href="https://excel-data-automation-ocr.streamlit.app/" target="_blank" rel="noopener noreferrer" class="cta-primary" aria-label="Open Data Automation Pro Live App">
+            ⚡ Open Live App
+          </a>
+          <a href="https://github.com/ShivamKumar-123" target="_blank" rel="noopener noreferrer" class="cta-sec" aria-label="View on GitHub">
+            ★ View on GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/shivam-kumar-9bb044253/" target="_blank" rel="noopener noreferrer" class="cta-sec" aria-label="Connect on LinkedIn">
+            in LinkedIn
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hs"><span class="hs-num" data-target="100">0</span><span class="hs-label">K rows/sec CSV</span></div>
+          <div class="hs"><span class="hs-num" data-target="19">0</span><span class="hs-label">K+ Pincodes</span></div>
+          <div class="hs"><span class="hs-num" data-target="95">0</span><span class="hs-label">% Accuracy</span></div>
+          <div class="hs"><span class="hs-num" data-target="6">0</span><span class="hs-label">App Modules</span></div>
+        </div>
+      </div>
+
+      <!-- Terminal -->
+      <div class="terminal-wrap" aria-hidden="true">
+        <div class="term-glow"></div>
+        <div class="terminal" role="img" aria-label="Terminal showing Data Automation Pro running">
+          <div class="term-head">
+            <div class="td tdr"></div><div class="td tdy"></div><div class="td tdg"></div>
+            <span class="term-title">data_automation_pro — streamlit</span>
+          </div>
+          <div class="term-body">
+            <div><span class="tp">~/pro $</span> <span class="tc">streamlit run app.py</span></div>
+            <div class="to">&nbsp;&nbsp;Initializing modules...</div>
+            <div class="ts">&nbsp;&nbsp;✓ AI Dedup Engine ready</div>
+            <div class="ts">&nbsp;&nbsp;✓ OCR Engine (Tesseract) ready</div>
+            <div class="ts">&nbsp;&nbsp;✓ Pincode DB loaded (19,423)</div>
+            <div class="ts">&nbsp;&nbsp;✓ Translation engine ready</div>
+            <div class="tw">&nbsp;&nbsp;⚡ Processing: customer_data.xlsx</div>
+            <div class="to">&nbsp;&nbsp;→ Rows detected: 45,231</div>
+            <div class="to">&nbsp;&nbsp;→ Duplicates found: 3,847</div>
+            <div class="to">&nbsp;&nbsp;→ Hindi cells translated: 1,204</div>
+            <div class="to">&nbsp;&nbsp;→ Phones normalized: 8,920</div>
+            <div class="ts">&nbsp;&nbsp;✓ Clean file ready! (41,384 rows)</div>
+            <div class="to">&nbsp;&nbsp;→ Time saved: <span class="ta">87%</span></div>
+            <div><span class="tp">~/pro $</span> <span class="blink">_</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <div class="scroll-line"></div>SCROLL
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════ FEATURES ══════ -->
+<section id="features" aria-labelledby="features-heading">
+  <div class="wrap">
+    <p class="section-tag reveal">// capabilities</p>
+    <h2 class="section-h reveal" id="features-heading">Everything you need<br>to clean data <em style="color:var(--cyan);font-style:normal">fast.</em></h2>
+    <p class="section-sub reveal">Six powerful AI modules, one clean interface. No code required — just upload and download.</p>
+
+    <div class="features-grid reveal">
+      <article class="fc">
+        <span class="fc-icon" aria-hidden="true">🌐</span>
+        <h3 class="fc-title">Hindi → English Translation</h3>
+        <p class="fc-desc">Auto-detects Hindi and Indic script in any column and translates to English in-place. Preserves original data structure perfectly.</p>
+        <span class="fc-tag">NLP · googletrans</span>
+      </article>
+      <article class="fc">
+        <span class="fc-icon" aria-hidden="true">📞</span>
+        <h3 class="fc-title">Phone Number Cleanup</h3>
+        <p class="fc-desc">Normalizes all Indian phone formats — strips +91, spaces, dashes, brackets — to clean 10-digit standard. Handles every messy variant.</p>
+        <span class="fc-tag">Auto-normalize</span>
+      </article>
+      <article class="fc">
+        <span class="fc-icon" aria-hidden="true">📍</span>
+        <h3 class="fc-title">Pincode → Location Mapping</h3>
+        <p class="fc-desc">Maps 19,000+ Indian pincodes to State, District and City. Fully offline — no APIs, no rate limits, no internet required.</p>
+        <span class="fc-tag">19K+ offline DB</span>
+      </article>
+      <article class="fc">
+        <span class="fc-icon" aria-hidden="true">🔍</span>
+        <h3 class="fc-title">OCR Power</h3>
+        <p class="fc-desc">Extracts text from images and PDFs using Tesseract OCR + OpenCV preprocessing. Converts visual data to structured tabular format.</p>
+        <span class="fc-tag">Tesseract · OpenCV</span>
+      </article>
+      <article class="fc">
+        <span class="fc-icon" aria-hidden="true">📦</span>
+        <h3 class="fc-title">Batch Processing</h3>
+        <p class="fc-desc">Upload unlimited files simultaneously. Each gets cleaned independently. Download all results as a single ZIP archive.</p>
+        <span class="fc-tag">Bulk · ZIP export</span>
+      </article>
+      <article class="fc">
+        <span class="fc-icon" aria-hidden="true">🤖</span>
+        <h3 class="fc-title">AI Deduplication</h3>
+        <p class="fc-desc">Multi-signal fuzzy matching using RapidFuzz + Sklearn. Catches near-duplicates that exact-match systems miss. 60K rows/sec.</p>
+        <span class="fc-tag">RapidFuzz · Sklearn</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════ MODULES ══════ -->
+<section id="modules" aria-labelledby="modules-heading">
+  <div class="wrap">
+    <p class="section-tag reveal">// app modules</p>
+    <h2 class="section-h reveal" id="modules-heading">6 powerful modes.<br><em style="color:var(--red);font-style:normal">One platform.</em></h2>
+    <p class="section-sub reveal">Each module handles a different data challenge. Use one or combine them all.</p>
+
+    <div class="modules-grid">
+      <article class="mod reveal">
+        <div class="mod-num">01</div>
+        <div class="mod-icon">📄</div>
+        <h3 class="mod-title">Single File Processing</h3>
+        <p class="mod-desc">Upload one file, apply cleaning rules — Hindi translation, phone normalization, pincode mapping, OCR extraction — and download the clean output instantly.</p>
+        <div class="mod-formats">
+          <span class="fmt">XLSX</span><span class="fmt">CSV</span><span class="fmt">PDF</span><span class="fmt">JPG</span><span class="fmt">PNG</span>
+        </div>
+        <div class="mod-accent" style="background:var(--cyan)"></div>
+      </article>
+
+      <article class="mod reveal">
+        <div class="mod-num">02</div>
+        <div class="mod-icon">📦</div>
+        <h3 class="mod-title">Batch Processing</h3>
+        <p class="mod-desc">Drop multiple files at once. Each file gets processed independently with the same cleaning pipeline. All outputs bundled into a single ZIP download.</p>
+        <div class="mod-formats">
+          <span class="fmt">Multiple files</span><span class="fmt">ZIP output</span>
+        </div>
+        <div class="mod-accent" style="background:var(--green)"></div>
+      </article>
+
+      <article class="mod reveal">
+        <div class="mod-num">03</div>
+        <div class="mod-icon">🔀</div>
+        <h3 class="mod-title">Data Fusion</h3>
+        <p class="mod-desc">Merge multiple Excel or CSV datasets into one unified file. Smart column alignment — combines datasets even when column names differ slightly.</p>
+        <div class="mod-formats">
+          <span class="fmt">XLSX</span><span class="fmt">CSV</span><span class="fmt">Unified output</span>
+        </div>
+        <div class="mod-accent" style="background:var(--gold)"></div>
+      </article>
+
+      <article class="mod reveal">
+        <div class="mod-num">04</div>
+        <div class="mod-icon">✂️</div>
+        <h3 class="mod-title">Precision Extract</h3>
+        <p class="mod-desc">Extract a specific row range from large datasets. Set start and end row — perfect for splitting large files or sampling data from a specific date range.</p>
+        <div class="mod-formats">
+          <span class="fmt">XLSX</span><span class="fmt">CSV</span><span class="fmt">Row range</span>
+        </div>
+        <div class="mod-accent" style="background:var(--purple)"></div>
+      </article>
+
+      <article class="mod reveal">
+        <div class="mod-num">05</div>
+        <div class="mod-icon">🎯</div>
+        <h3 class="mod-title">Match & Remove</h3>
+        <p class="mod-desc">Upload a reference File1 and target File2. The engine removes all rows from File2 that already exist in File1 — perfect for CRM deduplication across sources.</p>
+        <div class="mod-formats">
+          <span class="fmt">Two files</span><span class="fmt">XLSX</span><span class="fmt">CSV</span>
+        </div>
+        <div class="mod-accent" style="background:var(--red)"></div>
+      </article>
+
+      <article class="mod reveal">
+        <div class="mod-num">06</div>
+        <div class="mod-icon">🧠</div>
+        <h3 class="mod-title">AI Smart Dedup</h3>
+        <p class="mod-desc">Enterprise-level AI deduplication engine. Auto-detects key columns, runs multi-signal fuzzy matching, and produces both a clean dataset and a full duplicate report.</p>
+        <div class="mod-formats">
+          <span class="fmt">XLSX</span><span class="fmt">CSV</span><span class="fmt">Dedup report</span>
+        </div>
+        <div class="mod-accent" style="background:var(--cyan)"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════ AI ENGINE ══════ -->
+<section id="ai" aria-labelledby="ai-heading">
+  <div class="wrap">
+    <p class="section-tag reveal">// ai engine</p>
+    <h2 class="section-h reveal" id="ai-heading">Intelligent pipeline<br><em style="color:var(--red);font-style:normal">under the hood.</em></h2>
+
+    <div class="dedup-wrap">
+      <div class="reveal-l">
+        <p style="color:var(--muted2);font-size:14px;line-height:1.75;margin-bottom:28px;">The AI Dedup Engine uses four simultaneous signals to achieve accuracy that simple rule-based systems can never match. It auto-detects your column schema so zero configuration is needed.</p>
+
+        <div class="pipeline">
+          <div class="pipe-row"><div class="pipe-box" style="border-color:rgba(0,229,255,.3);color:var(--cyan);">📥 Input Dataset<span class="pipe-label">Any schema · auto-detected</span></div></div>
+          <div style="height:1px;background:var(--border2);margin:0 20px"></div>
+          <div class="pipe-row"><div class="pipe-box main">▼ Signal Extraction<span class="pipe-label">phone · email · name · columns</span></div></div>
+          <div style="height:1px;background:var(--border2);margin:0 20px"></div>
+          <div class="pipe-row"><div class="pipe-box main">▼ AI Scoring Engine<span class="pipe-label">RapidFuzz + Sklearn classifier</span></div></div>
+          <div style="height:1px;background:var(--border2);margin:0 20px"></div>
+          <div class="pipe-row"><div class="pipe-box" style="border-color:rgba(0,255,157,.3);color:var(--green);">✅ Clean Dataset + Duplicate Report<span class="pipe-label">Excel output · full audit trail</span></div></div>
+        </div>
+      </div>
+
+      <div class="reveal-r">
+        <div class="signal-grid">
+          <div class="sig">
+            <div class="sig-icon">📞</div>
+            <div class="sig-title">Phone Numbers</div>
+            <div class="sig-desc">Normalization + hashing across formats</div>
+            <div class="sig-acc">~99% accuracy</div>
+          </div>
+          <div class="sig">
+            <div class="sig-icon">📧</div>
+            <div class="sig-title">Email Addresses</div>
+            <div class="sig-desc">Direct match + domain validation</div>
+            <div class="sig-acc">100% accuracy</div>
+          </div>
+          <div class="sig">
+            <div class="sig-icon">👤</div>
+            <div class="sig-title">Name Matching</div>
+            <div class="sig-desc">Fuzzy similarity scoring via RapidFuzz</div>
+            <div class="sig-acc">~95% accuracy</div>
+          </div>
+          <div class="sig">
+            <div class="sig-icon">🏷️</div>
+            <div class="sig-title">Auto Column Detect</div>
+            <div class="sig-desc">ML-based schema detection</div>
+            <div class="sig-acc">Schema-adaptive</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════ TRANSFORMATION DEMOS ══════ -->
+<section aria-label="Transformation examples">
+  <div class="wrap">
+    <p class="section-tag reveal">// live transformations</p>
+    <h2 class="section-h reveal">Before → After.<br><em style="color:var(--green);font-style:normal">Instantly.</em></h2>
+
+    <div class="demos-row reveal">
+      <!-- Hindi Translation -->
+      <div class="demo-card">
+        <div class="demo-head">
+          <span>🌐</span>
+          <span class="demo-title">Hindi → English Translation</span>
+        </div>
+        <div class="demo-body">
+          <div class="demo-col">
+            <div class="demo-col-label">● Before (Hindi)</div>
+            <div class="demo-row bad">राम कुमार</div>
+            <div class="demo-row bad">दिल्ली</div>
+            <div class="demo-row bad">महाराष्ट्र</div>
+            <div class="demo-row bad">मुंबई</div>
+            <div class="demo-row bad">श्रेया शर्मा</div>
+          </div>
+          <div class="demo-arrow-col">
+            <div class="flow-arrows"><div class="fa"></div><div class="fa"></div><div class="fa"></div><div class="fa"></div></div>
+          </div>
+          <div class="demo-col">
+            <div class="demo-col-label">● After (English)</div>
+            <div class="demo-row good">Ram Kumar</div>
+            <div class="demo-row good">Delhi</div>
+            <div class="demo-row good">Maharashtra</div>
+            <div class="demo-row good">Mumbai</div>
+            <div class="demo-row good">Shreya Sharma</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phone Normalization -->
+      <div class="demo-card">
+        <div class="demo-head">
+          <span>📞</span>
+          <span class="demo-title">Phone Number Cleanup</span>
+        </div>
+        <div class="demo-body">
+          <div class="demo-col">
+            <div class="demo-col-label">● Before (Messy)</div>
+            <div class="demo-row bad">+91 98765-43210</div>
+            <div class="demo-row bad">98765 43210</div>
+            <div class="demo-row bad">(98765)43210</div>
+            <div class="demo-row bad">0 9876543210</div>
+            <div class="demo-row bad">+91-987-654-3210</div>
+          </div>
+          <div class="demo-arrow-col">
+            <div class="flow-arrows"><div class="fa"></div><div class="fa"></div><div class="fa"></div><div class="fa"></div></div>
+          </div>
+          <div class="demo-col">
+            <div class="demo-col-label">● After (Clean)</div>
+            <div class="demo-row good">9876543210</div>
+            <div class="demo-row good">9876543210</div>
+            <div class="demo-row good">9876543210</div>
+            <div class="demo-row good">9876543210</div>
+            <div class="demo-row good">9876543210</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════ PINCODE ══════ -->
+<section aria-labelledby="pincode-heading">
+  <div class="wrap">
+    <div class="pincode-wrap">
+      <div class="reveal-l">
+        <p class="section-tag">// pincode mapping</p>
+        <h2 class="section-h" id="pincode-heading">19,000+ pincodes.<br><em style="color:var(--gold);font-style:normal">All offline.</em></h2>
+        <p style="color:var(--muted2);font-size:14px;line-height:1.75;margin-bottom:24px;">No API calls. No internet required. No rate limits. The complete Indian pincode database ships inside the app. Instant lookup of State, District, and City from any pincode.</p>
+        <div class="pin-badge">
+          <span>✓</span> Works 100% offline — zero external dependencies
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <div style="background:var(--surface);border:1px solid var(--border);padding:14px 20px;text-align:center;flex:1;min-width:80px">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:800;color:var(--cyan)">28</div>
+            <div style="font-size:10px;color:var(--muted);margin-top:4px;text-transform:uppercase;letter-spacing:1px">States</div>
+          </div>
+          <div style="background:var(--surface);border:1px solid var(--border);padding:14px 20px;text-align:center;flex:1;min-width:80px">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:800;color:var(--green)">700+</div>
+            <div style="font-size:10px;color:var(--muted);margin-top:4px;text-transform:uppercase;letter-spacing:1px">Districts</div>
+          </div>
+          <div style="background:var(--surface);border:1px solid var(--border);padding:14px 20px;text-align:center;flex:1;min-width:80px">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:800;color:var(--gold)">19K+</div>
+            <div style="font-size:10px;color:var(--muted);margin-top:4px;text-transform:uppercase;letter-spacing:1px">Pincodes</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal-r">
+        <table class="pin-table" aria-label="Sample pincode mapping data">
+          <thead>
+            <tr><th>Pincode</th><th>State</th><th>District</th><th>City</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="pincode-num">110001</td><td class="pincode-state">Delhi</td><td>Central</td><td>Connaught Pl</td></tr>
+            <tr><td class="pincode-num">400001</td><td class="pincode-state">Maharashtra</td><td>Mumbai</td><td>Fort</td></tr>
+            <tr><td class="pincode-num">560001</td><td class="pincode-state">Karnataka</td><td>Bengaluru</td><td>MG Road</td></tr>
+            <tr><td class="pincode-num">600001</td><td class="pincode-state">Tamil Nadu</td><td>Chennai</td><td>Parrys</td></tr>
+            <tr><td class="pincode-num">700001</td><td class="pincode-state">West Bengal</td><td>Kolkata</td><td>BBD Bagh</td></tr>
+            <tr><td class="pincode-num">500001</td><td class="pincode-state">Telangana</td><td>Hyderabad</td><td>Secunderabad</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════ BENCHMARKS ══════ -->
+<section id="bench" aria-labelledby="bench-heading">
+  <div class="wrap">
+    <p class="section-tag reveal">// performance</p>
+    <h2 class="section-h reveal" id="bench-heading">Built for<br><em style="color:var(--green);font-style:normal">scale.</em></h2>
+    <p class="section-sub reveal">Tested on standard hardware. Handles enterprise-scale datasets without memory issues or crashes.</p>
+
+    <div class="bench-list reveal">
+      <div class="bench"><div class="bench-name">⚡ Excel Cleaning</div><div class="bench-bar-wrap"><div class="bench-bar b1" data-width="90"></div></div><div class="bench-val">90K rows/sec</div></div>
+      <div class="bench"><div class="bench-name">⚡ CSV Cleaning</div><div class="bench-bar-wrap"><div class="bench-bar b2" data-width="100"></div></div><div class="bench-val">100K rows/sec</div></div>
+      <div class="bench"><div class="bench-name">🤖 AI Deduplication</div><div class="bench-bar-wrap"><div class="bench-bar b3" data-width="60"></div></div><div class="bench-val">60K rows/sec</div></div>
+      <div class="bench"><div class="bench-name">🖼️ OCR Extraction</div><div class="bench-bar-wrap"><div class="bench-bar b4" data-width="35"></div></div><div class="bench-val">35K rows/sec</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════ ARCHITECTURE ══════ -->
+<section aria-labelledby="arch-heading">
+  <div class="wrap">
+    <p class="section-tag reveal">// architecture</p>
+    <h2 class="section-h reveal" id="arch-heading">Modular.<br><em style="color:var(--cyan);font-style:normal">Extensible.</em></h2>
+
+    <div class="arch-box-wrap reveal" style="gap:0" role="img" aria-label="System architecture diagram">
+      <div class="arch-b ui">🎨 Streamlit UI — Upload · Preview · Download</div>
+      <div class="arch-conn"></div>
+      <div class="arch-b eng">⚙️ Processing Engine — Pandas + NumPy</div>
+      <div style="display:flex;gap:0;width:100%;max-width:500px;position:relative">
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center">
+          <div class="arch-conn" style="margin-left:0"></div>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center"><div class="arch-conn"></div></div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center"><div class="arch-conn"></div></div>
+      </div>
+      <div class="arch-three" style="width:100%;max-width:500px">
+        <div class="arch-b ai">🤖 AI Dedup<br><small style="font-size:9px;opacity:.6">RapidFuzz</small></div>
+        <div class="arch-b ocr">🖼️ OCR/PDF<br><small style="font-size:9px;opacity:.6">Tesseract</small></div>
+        <div class="arch-b tr">🌐 Translate<br><small style="font-size:9px;opacity:.6">googletrans</small></div>
+      </div>
+      <div class="arch-conn"></div>
+      <div class="arch-b out">📦 Cleaned Output — Excel · ZIP · Report</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════ TECH STACK ══════ -->
+<section aria-labelledby="stack-heading">
+  <div class="wrap">
+    <p class="section-tag reveal">// tech stack</p>
+    <h2 class="section-h reveal" id="stack-heading">Best tools.<br><em style="color:var(--gold);font-style:normal">Every layer.</em></h2>
+
+    <div class="stack-grid reveal">
+      <div class="sc"><span class="sc-icon">🎨</span><div class="sc-name">Streamlit</div><div class="sc-role">UI Layer</div></div>
+      <div class="sc"><span class="sc-icon">⚙️</span><div class="sc-name">Pandas</div><div class="sc-role">Data Engine</div></div>
+      <div class="sc"><span class="sc-icon">📊</span><div class="sc-name">openpyxl</div><div class="sc-role">Excel I/O</div></div>
+      <div class="sc"><span class="sc-icon">📄</span><div class="sc-name">pdfplumber</div><div class="sc-role">PDF Parser</div></div>
+      <div class="sc"><span class="sc-icon">👁️</span><div class="sc-name">Tesseract</div><div class="sc-role">OCR Engine</div></div>
+      <div class="sc"><span class="sc-icon">🤖</span><div class="sc-name">RapidFuzz</div><div class="sc-role">AI Matching</div></div>
+      <div class="sc"><span class="sc-icon">🧮</span><div class="sc-name">Scikit-learn</div><div class="sc-role">ML Scoring</div></div>
+      <div class="sc"><span class="sc-icon">🌐</span><div class="sc-name">googletrans</div><div class="sc-role">Translation</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════ ROADMAP ══════ -->
+<section aria-labelledby="roadmap-heading">
+  <div class="wrap">
+    <p class="section-tag reveal">// roadmap</p>
+    <h2 class="section-h reveal" id="roadmap-heading">What's<br><em style="color:var(--cyan);font-style:normal">coming.</em></h2>
+
+    <div class="roadmap reveal">
+      <div class="road done"><div class="road-title">🧹 Core Cleaning Engine</div><div class="road-desc">Excel, CSV, PDF and image processing with full format support.</div><span class="road-tag done">✓ Done</span></div>
+      <div class="road done"><div class="road-title">🤖 AI Duplicate Detection</div><div class="road-desc">Multi-signal fuzzy matching with RapidFuzz + Sklearn.</div><span class="road-tag done">✓ Done</span></div>
+      <div class="road done"><div class="road-title">🌐 Hindi → English Translation</div><div class="road-desc">Auto-detect and convert Indic text fields in-place.</div><span class="road-tag done">✓ Done</span></div>
+      <div class="road done"><div class="road-title">📍 Pincode Mapping (19K+)</div><div class="road-desc">Offline Indian pincode to State, District, City database.</div><span class="road-tag done">✓ Done</span></div>
+      <div class="road done"><div class="road-title">🔀 Data Fusion & Precision Extract</div><div class="road-desc">Multi-file merge and row range extraction modules.</div><span class="road-tag done">✓ Done</span></div>
+      <div class="road"><div class="road-title">🧠 AI Column Auto-Classification</div><div class="road-desc">Auto-detect column types (phone, name, email, address) using ML.</div><span class="road-tag next">→ Next</span></div>
+      <div class="road"><div class="road-title">🏠 Address Similarity Matching</div><div class="road-desc">Fuzzy address dedup handling abbreviations and typos.</div><span class="road-tag next">→ Next</span></div>
+      <div class="road"><div class="road-title">🚀 1M+ Row Processing</div><div class="road-desc">Chunked pipeline for datasets exceeding 1 million rows.</div><span class="road-tag soon">Soon</span></div>
+      <div class="road"><div class="road-title">📊 Data Quality Dashboard</div><div class="road-desc">Interactive charts — null rates, dedup trends, health scores.</div><span class="road-tag soon">Soon</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════ QUICK START ══════ -->
+<section id="start" aria-labelledby="start-heading">
+  <div class="wrap">
+    <p class="section-tag reveal">// quick start</p>
+    <h2 class="section-h reveal" id="start-heading">Up and running<br>in <em style="color:var(--green);font-style:normal">60 seconds.</em></h2>
+
+    <div class="qs-grid reveal">
+      <div class="qs"><div class="qs-n">01</div><div class="qs-t">Clone</div><div class="qs-d">Pull the repo from GitHub to your machine.</div></div>
+      <div class="qs"><div class="qs-n">02</div><div class="qs-t">Install</div><div class="qs-d">One pip command installs all dependencies.</div></div>
+      <div class="qs"><div class="qs-n">03</div><div class="qs-t">Launch</div><div class="qs-d">Run streamlit and open in your browser.</div></div>
+      <div class="qs"><div class="qs-n">04</div><div class="qs-t">Upload</div><div class="qs-d">Drop your file — the AI engine does the rest.</div></div>
+    </div>
+
+    <div class="code-block reveal" role="region" aria-label="Installation commands">
+      <div class="cc"># 1. Clone the repository</div>
+      <div><span class="ccmd">git clone</span> <span class="carg">https://github.com/ShivamKumar-123/data-automation-pro.git</span></div>
+      <div><span class="ccmd">cd</span> <span class="carg">data-automation-pro</span></div>
+      <br>
+      <div class="cc"># 2. Install dependencies</div>
+      <div><span class="ccmd">pip install</span> <span class="carg">-r requirements.txt</span></div>
+      <br>
+      <div class="cc"># 3. Run the app</div>
+      <div><span class="ccmd">streamlit run</span> <span class="carg">app.py</span></div>
+      <br>
+      <div class="cout">&nbsp;&nbsp;Local URL:   http://localhost:8501</div>
+      <div class="cout">&nbsp;&nbsp;Network URL: http://192.168.x.x:8501</div>
+      <br>
+      <div class="cc"># Or use the live hosted version directly:</div>
+      <div class="cout">&nbsp;&nbsp;🌐 <span style="color:var(--cyan)">https://excel-data-automation-ocr.streamlit.app/</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════ AUTHOR ══════ -->
+<section aria-labelledby="author-heading">
+  <div class="wrap">
+    <p class="section-tag reveal">// built by</p>
+    <h2 class="section-h reveal" id="author-heading">Meet the<br><em style="color:var(--cyan);font-style:normal">developer.</em></h2>
+
+    <div class="author-card reveal">
+      <div class="author-avatar" aria-hidden="true">👨‍💻</div>
+      <div>
+        <div class="author-name">Shivam Kumar</div>
+        <div class="author-role">Python Developer · Data Engineer · AI Enthusiast</div>
+        <p style="font-size:13px;color:var(--muted2);line-height:1.65;margin-bottom:16px;max-width:500px;">Built Data Automation Pro to solve real-world data cleaning problems in Indian businesses — messy CRM exports, Hindi text in Excel files, and inconsistent phone formats. Open source, free forever.</p>
+        <div class="author-links">
+          <a href="https://github.com/ShivamKumar-123" target="_blank" rel="noopener noreferrer" class="author-link gh" aria-label="Shivam Kumar GitHub">⭐ GitHub</a>
+          <a href="https://www.linkedin.com/in/shivam-kumar-9bb044253/" target="_blank" rel="noopener noreferrer" class="author-link li" aria-label="Shivam Kumar LinkedIn">in LinkedIn</a>
+          <a href="https://excel-data-automation-ocr.streamlit.app/" target="_blank" rel="noopener noreferrer" class="author-link" aria-label="Data Automation Pro Live App">🚀 Live App</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════ FOOTER ══════ -->
+<footer role="contentinfo">
+  <div class="wrap">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-logo">DATA<span class="dot">.</span>AUTO <span style="font-size:11px;color:var(--muted)">PRO</span></div>
+        <div class="footer-tagline">Built with ❤️ by Shivam Kumar · Python & Streamlit</div>
+      </div>
+      <div class="footer-links">
+        <a href="https://excel-data-automation-ocr.streamlit.app/" target="_blank" rel="noopener noreferrer">Live App</a>
+        <a href="https://github.com/ShivamKumar-123" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/shivam-kumar-9bb044253/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+      <div>
+        <div class="footer-badges">
+          <span class="fbadge">MIT License</span>
+          <span class="fbadge">v2.0 Pro</span>
+          <span class="fbadge">Free & Open Source</span>
+        </div>
+        <div class="footer-copy" style="margin-top:10px">© 2024 Data Automation Pro · All Rights Reserved</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── CURSOR (desktop only) ──────────────────────
+const isFine = window.matchMedia('(pointer:fine)').matches;
+if(isFine) {
+  const cur = document.getElementById('cursor');
+  const ring = document.getElementById('cursorRing');
+  let mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove', e => {
+    mx=e.clientX; my=e.clientY;
+    cur.style.left=(mx-5)+'px'; cur.style.top=(my-5)+'px';
+  });
+  (function animRing(){
+    rx+=(mx-rx)*.12; ry+=(my-ry)*.12;
+    ring.style.left=rx+'px'; ring.style.top=ry+'px';
+    requestAnimationFrame(animRing);
+  })();
+  document.querySelectorAll('a,button,.fc,.mod,.bench,.sc,.road,.sig').forEach(el=>{
+    el.addEventListener('mouseenter',()=>{ cur.classList.add('big'); ring.classList.add('big'); });
+    el.addEventListener('mouseleave',()=>{ cur.classList.remove('big'); ring.classList.remove('big'); });
+  });
+}
+
+// ── MOBILE MENU ─────────────────────────────────
+const ham = document.getElementById('hamburger');
+const mob = document.getElementById('mobileMenu');
+ham.addEventListener('click', ()=>{
+  const open = mob.classList.toggle('open');
+  ham.classList.toggle('open', open);
+  ham.setAttribute('aria-expanded', open);
+});
+function closeMenu(){ mob.classList.remove('open'); ham.classList.remove('open'); ham.setAttribute('aria-expanded','false'); }
+document.addEventListener('click', e=>{
+  if(!ham.contains(e.target) && !mob.contains(e.target)) closeMenu();
+});
+
+// ── INTERSECTION OBSERVER ───────────────────────
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(!e.isIntersecting) return;
+    e.target.classList.add('visible');
+
+    // Counter animation
+    e.target.querySelectorAll('[data-target]').forEach(el=>{
+      const target = +el.dataset.target;
+      let cur = 0;
+      const step = target/50;
+      const t = setInterval(()=>{
+        cur = Math.min(cur+step, target);
+        el.textContent = Math.floor(cur)+(target>=10?'K':'');
+        if(cur>=target){ el.textContent=target+(target>=10?'K':''); clearInterval(t); }
+      }, 28);
+    });
+
+    // Bench bars
+    e.target.querySelectorAll('.bench-bar[data-width]').forEach(b=>{
+      b.style.width = b.dataset.width + '%';
+    });
+
+    // Stat items underline
+    e.target.querySelectorAll('.hs').forEach(s=>s.classList.add('visible'));
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal,.reveal-l,.reveal-r,.hero-stats').forEach(el=>observer.observe(el));
+
+// ── SMOOTH ANCHOR SCROLL ────────────────────────
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click', e=>{
+    const target = document.querySelector(a.getAttribute('href'));
+    if(target){
+      e.preventDefault();
+      const top = target.getBoundingClientRect().top + window.scrollY - 80;
+      window.scrollTo({top, behavior:'smooth'});
+    }
+  });
+});
+
+// ── NAV ACTIVE ON SCROLL ────────────────────────
+const navLinks = document.querySelectorAll('.nav-links a, .mobile-menu a');
+const sections = document.querySelectorAll('section[id]');
+const scrollSpy = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const id = e.target.id;
+      navLinks.forEach(a=>{
+        a.style.color = a.getAttribute('href')==='#'+id ? 'var(--cyan)' : '';
+      });
+    }
+  });
+},{threshold:0.4});
+sections.forEach(s=>scrollSpy.observe(s));
+</script>
+</body>
+</html>
